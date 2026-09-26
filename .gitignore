@@ -1,0 +1,13 @@
+# This GitHub repo is mobile + training only.
+# The API lives in Nagarjunyogesh/cariospectra-api.
+backend/
+
+.DS_Store
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/.venv/
+**/.expo/
+**/__pycache__/
+**/*.pyc

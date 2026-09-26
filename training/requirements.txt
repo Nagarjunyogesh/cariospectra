@@ -1,0 +1,4 @@
+# Training deps. If you already made the backend venv, it has ultralytics —
+# you can reuse it and just `pip install roboflow` for dataset downloads.
+ultralytics==8.3.55
+roboflow==1.1.50

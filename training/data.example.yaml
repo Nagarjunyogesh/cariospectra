@@ -1,0 +1,31 @@
+# Example dataset config for YOLO training.
+#
+# If you download from Roboflow, it generates its OWN data.yaml with correct
+# paths and class names — use that one and ignore this file. This template is
+# for when you assemble a dataset by hand.
+#
+# Expected folder layout (YOLO format):
+#   datasets/caries/
+#     images/train/*.jpg      labels/train/*.txt
+#     images/val/*.jpg        labels/val/*.txt
+#     images/test/*.jpg       labels/test/*.txt
+# Each label .txt line:  <class_id> <x_center> <y_center> <width> <height>  (normalized 0..1)
+
+path: datasets/caries        # dataset root (relative to this file or absolute)
+train: images/train
+val: images/val
+test: images/test            # optional
+
+# Class names. For a simple single-class caries detector, keep just one.
+names:
+  0: caries
+
+# Multi-class example (uncomment / adapt). The backend counts only caries-like
+# classes as positive (configurable via CARIES_CLASSES), so extra classes such
+# as "tooth" are safe to include for richer training.
+# names:
+#   0: tooth
+#   1: caries
+#   2: deep-caries
+#   3: cavity
+#   4: crack
