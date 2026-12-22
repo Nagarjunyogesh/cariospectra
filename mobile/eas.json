@@ -8,7 +8,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_BASE_URL": "https://lyricism-coat-duplex.ngrok-free.dev"
+        "EXPO_PUBLIC_API_BASE_URL": "https://8000-01m3fa9t6srssrzabsbnbrcfd3.cloudspaces.litng.ai"
       }
     },
     "production": {
@@ -16,7 +16,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_BASE_URL": "https://lyricism-coat-duplex.ngrok-free.dev"
+        "EXPO_PUBLIC_API_BASE_URL": "https://8000-01m3fa9t6srssrzabsbnbrcfd3.cloudspaces.litng.ai"
       }
     }
   },

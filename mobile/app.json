@@ -58,7 +58,8 @@
         {
           "locationWhenInUsePermission": "CarioSpectra uses your location to suggest nearby dentists that can treat your screening result."
         }
-      ]
+      ],
+      "expo-status-bar"
     ]
   }
 }
